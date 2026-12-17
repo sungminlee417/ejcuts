@@ -4,9 +4,9 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "EJ Cuts | Barber services by EJ",
+  title: "EJ Cuts | Licensed hair stylist — I come to your home",
   description:
-    "EJ Cuts, barber services by EJ. Services, hours, and booking information.",
+    "EJ Cuts by EJ, licensed hair stylist in Austin. I come to your home. Services, prices, and online booking.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
