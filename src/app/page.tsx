@@ -10,7 +10,7 @@ export default async function HomePage() {
         <div className="wrap">
           <nav>
             <a href="#services">Services</a>
-            <a href="#about">About</a>
+            <a href="/about">About</a>
             <a href="#book">Book</a>
             <a href="#faq">FAQ</a>
           </nav>
@@ -68,6 +68,11 @@ export default async function HomePage() {
               }}
             />
             <p className="lede">{content.aboutBody}</p>
+            <p>
+              <a className="button" href="/about">
+                More about EJ
+              </a>
+            </p>
           </div>
         </section>
 
