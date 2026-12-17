@@ -26,7 +26,12 @@ export async function getContent(): Promise<SiteContent> {
     );
     if (!data) return placeholderContent;
     const filled = Object.fromEntries(
-      Object.entries(data).filter(([, value]) => value != null),
+      Object.entries(data).filter(([, value]) => {
+        if (value == null) return false;
+        // Ignore test text like "123123123" typed into Sanity fields.
+        if (typeof value === "string" && /^[\d\s]+$/.test(value)) return false;
+        return true;
+      }),
     ) as Partial<SiteContent>;
     return { ...placeholderContent, ...filled };
   } catch {
