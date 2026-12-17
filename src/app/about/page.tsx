@@ -44,11 +44,9 @@ export default function AboutPage() {
           <div className="wrap">
             <h2>About EJ</h2>
             <div className="cards">
-              {POINTS.map((point, i) => (
+              {POINTS.map((point) => (
                 <article className="card" key={point.title}>
-                  <h3>
-                    {i + 1}. {point.title}
-                  </h3>
+                  <h3>{point.title}</h3>
                   <p>{point.text}</p>
                 </article>
               ))}
