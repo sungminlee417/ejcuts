@@ -8,9 +8,6 @@ export default async function HomePage() {
     <>
       <header className="site">
         <div className="wrap">
-          <a className="brand" href="/">
-            EJ <span>Cuts</span>
-          </a>
           <nav>
             <a href="#services">Services</a>
             <a href="#about">About</a>
