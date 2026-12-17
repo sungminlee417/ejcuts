@@ -1,8 +1,8 @@
 import { getContent } from "@/lib/getContent";
+import BookingForm from "./BookingForm";
 
 export default async function HomePage() {
   const content = await getContent();
-  const bookingReady = Boolean(content.bookingUrl);
 
   return (
     <>
@@ -14,7 +14,7 @@ export default async function HomePage() {
           <nav>
             <a href="#services">Services</a>
             <a href="#about">About</a>
-            <a href="#visit">Visit</a>
+            <a href="#book">Book</a>
             <a href="#faq">FAQ</a>
           </nav>
         </div>
@@ -25,21 +25,17 @@ export default async function HomePage() {
           <div className="tagline">{content.tagline}</div>
           <h1>{content.heroHeading}</h1>
           <p>{content.heroSubheading}</p>
-          {bookingReady ? (
-            <a className="button" href={content.bookingUrl}>
-              Book an appointment
-            </a>
-          ) : (
-            <span className="button disabled">Booking link coming soon</span>
-          )}
+          <a className="button" href="#book">
+            Book a haircut
+          </a>
         </div>
 
         <section id="services">
           <div className="wrap">
             <h2>Services</h2>
             <p className="lede">
-              [Placeholder services. Confirm service names, prices, and
-              durations with EJ before launch.]
+              New clients get $5 off the first haircut. Bring a neighbor
+              and you both get $5 off. Your 12th haircut is free.
             </p>
             <div className="cards">
               {content.services.map((service) => (
@@ -57,60 +53,31 @@ export default async function HomePage() {
         </section>
 
         <section id="about">
-          <div className="wrap two-col">
-            <div>
-              <h2>{content.aboutHeading}</h2>
-              <p className="lede">{content.aboutBody}</p>
-            </div>
-            <div className="photo-placeholder">
-              [Photo of EJ to be added in Sanity Studio]
-            </div>
-          </div>
-        </section>
-
-        <section id="gallery">
           <div className="wrap">
-            <h2>Recent work</h2>
-            <p className="lede">
-              [Gallery placeholder. Add real haircut photos in Sanity Studio.
-              No stock or AI photos presented as EJ&apos;s work.]
-            </p>
-            <div className="cards">
-              <div className="photo-placeholder">[Photo 1 to be added]</div>
-              <div className="photo-placeholder">[Photo 2 to be added]</div>
-              <div className="photo-placeholder">[Photo 3 to be added]</div>
-            </div>
+            <h2>{content.aboutHeading}</h2>
+            <p className="lede">{content.aboutBody}</p>
           </div>
         </section>
 
-        <section id="visit">
+        <section id="book">
           <div className="wrap two-col">
             <div>
-              <h2>Visit</h2>
-              <p className="lede">{content.location}</p>
+              <h2>Book here</h2>
+              <p className="lede">
+                Book right here on this website. Fill in the form and tap
+                the button — it opens a text message to EJ with your
+                booking ready. Just press send.
+              </p>
+              <p>{content.location}</p>
               <p>Phone: {content.phone}</p>
-              <p>Email: {content.email}</p>
               {content.instagramUrl ? (
                 <p>
-                  <a href={content.instagramUrl}>Instagram</a>
+                  See haircut photos on{" "}
+                  <a href={content.instagramUrl}>Instagram @j.j.sola</a>
                 </p>
-              ) : (
-                <p>[Instagram link to be added]</p>
-              )}
+              ) : null}
             </div>
-            <div>
-              <h2>Hours</h2>
-              <table className="hours">
-                <tbody>
-                  {content.hours.map((row) => (
-                    <tr key={row.days}>
-                      <td>{row.days}</td>
-                      <td>{row.time}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+            <BookingForm />
           </div>
         </section>
 
@@ -129,8 +96,10 @@ export default async function HomePage() {
 
       <footer className="site">
         <div className="wrap">
-          <span>{content.brandName}. {content.tagline}.</span>
-          <span>[Placeholder site, content to be confirmed before launch]</span>
+          <span>
+            {content.brandName}. {content.tagline}.
+          </span>
+          <span>Licensed stylist in Austin, Texas.</span>
         </div>
       </footer>
     </>
