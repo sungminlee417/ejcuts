@@ -1,0 +1,21 @@
+name: Unzip vercel config
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip and commit
+        run: |
+          unzip -o ejcuts-vercel.zip
+          rm ejcuts-vercel.zip
+          rm .github/workflows/unzip-vercel.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Set Vercel framework to Next.js"
+          git push
