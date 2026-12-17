@@ -15,7 +15,9 @@ export async function getContent(): Promise<SiteContent> {
     const data = await client.fetch<Partial<SiteContent> | null>(
       siteContentQuery,
       {},
-      { next: { revalidate: 60 } },
+      // Timed fallback; the Sanity webhook at /api/revalidate refreshes
+      // this tag immediately on publish.
+      { next: { revalidate: 60, tags: ["siteContent"] } },
     );
     if (!data) return placeholderContent;
     return { ...placeholderContent, ...data };
