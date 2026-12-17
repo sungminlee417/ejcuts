@@ -25,7 +25,7 @@ export default async function HomePage() {
           <div className="tagline">{content.tagline}</div>
           <h1>{content.heroHeading}</h1>
           <p>{content.heroSubheading}</p>
-          <a className="button" href="#book">
+          <a className="button" href={content.bookingUrl}>
             Book a haircut
           </a>
         </div>
@@ -64,9 +64,14 @@ export default async function HomePage() {
             <div>
               <h2>Book here</h2>
               <p className="lede">
-                Book right here on this website. Fill in the form and tap
-                the button — it opens a text message to EJ with your
-                booking ready. Just press send.
+                Book right here: tap the button and pick a free time on
+                Google Calendar, Monday to Sunday, 10am to 6pm. Or fill
+                in the form to text EJ instead.
+              </p>
+              <p>
+                <a className="button" href={content.bookingUrl}>
+                  Book on Google Calendar
+                </a>
               </p>
               <p>{content.location}</p>
               <p>Phone: {content.phone}</p>

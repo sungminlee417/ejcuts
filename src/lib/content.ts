@@ -102,13 +102,13 @@ export const placeholderContent: SiteContent = {
   location: "I come to your home in Austin. No driving, no waiting at a shop.",
   phone: "(908) 331-2387",
   email: "",
-  bookingUrl: "#book",
+  bookingUrl: "https://calendar.app.google/Bu9K49zTCfC7PbB87",
   instagramUrl: "https://www.instagram.com/j.j.sola",
   faqs: [
     {
       question: "How do I book an appointment?",
       answer:
-        "Book right here on this website in the Book section. Or text (908) 331-2387 for questions.",
+        "Tap Book a haircut on this website and pick a time on Google Calendar. Or text (908) 331-2387 for questions.",
     },
     {
       question: "Where do you cut hair?",
