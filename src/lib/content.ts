@@ -39,7 +39,7 @@ export const placeholderContent: SiteContent = {
     "I come to your home. No driving, no waiting at a shop. Kind, careful haircuts by EJ, a licensed stylist in Austin.",
   aboutHeading: "Meet EJ",
   aboutBody:
-    "I am EJ, a licensed stylist in Austin. I will listen to what you want and take my time to do it right. Men's cuts, fades, beard trims, and kids' haircuts too.",
+    "I am EJ, a licensed hair stylist in Austin. I really like cutting hair, and I have been doing it for years — men's cuts, fades, beard trims, women's cuts, and kids' haircuts too. I am kind and patient. I listen carefully to what you want, and I take my time to do it right. Your haircut should feel good and look good, and you should feel comfortable the whole time. That is why I come to your home: no driving, no waiting, just a careful haircut at your own pace.",
   services: [
     {
       name: "EJ Classic Cut",
