@@ -1,12 +1,10 @@
 /**
  * EJ Cuts site content.
  *
- * PLACEHOLDER CONTENT: EJ's real services, prices, hours, location, phone,
- * booking link, and photos are not confirmed yet. Everything marked
- * "to be added / confirm" below must be replaced before launch.
- * Once Sanity is connected, the same fields are editable in Sanity Studio
- * at /studio (see src/sanity/schemaTypes). This file is the fallback used
- * when Sanity is not configured or returns no document.
+ * Real content from EJ's poster (Dec 16, 2026). EJ is a licensed
+ * cosmetologist and hair stylist, not a barber. He comes to the
+ * customer's home. Once Sanity fields are filled in, Sanity values
+ * override these; empty Sanity fields keep these values.
  */
 
 export interface Service {
@@ -35,55 +33,91 @@ export interface SiteContent {
 
 export const placeholderContent: SiteContent = {
   brandName: "EJ Cuts",
-  tagline: "Barber services by EJ",
-  heroHeading: "Clean cuts, done with care.",
+  tagline: "Licensed hair stylist — I come to your home",
+  heroHeading: "EJ CUTS",
   heroSubheading:
-    "Welcome to EJ Cuts. [Placeholder intro: add a short line about EJ, her experience, and who she serves.]",
+    "I come to your home. No driving, no waiting at a shop. Kind, careful haircuts by EJ, a licensed stylist in Austin.",
   aboutHeading: "Meet EJ",
   aboutBody:
-    "[Placeholder bio: add EJ's story here. How long she has been cutting hair, what she specializes in, and what clients can expect in her chair. Add a photo of EJ in Sanity Studio.]",
+    "I am EJ, a licensed stylist in Austin. I will listen to what you want and take my time to do it right. Men's cuts, fades, beard trims, and kids' haircuts too.",
   services: [
     {
-      name: "[Service 1, to be confirmed]",
-      description: "[Placeholder description. Confirm the service name and details with EJ.]",
-      price: "Price to be added",
-      duration: "Duration to be added",
+      name: "EJ Classic Cut",
+      description: "A clean, classic haircut, done with care.",
+      price: "$35",
+      duration: "",
     },
     {
-      name: "[Service 2, to be confirmed]",
-      description: "[Placeholder description. Confirm the service name and details with EJ.]",
-      price: "Price to be added",
-      duration: "Duration to be added",
+      name: "Zero Fade",
+      description: "Skin fade, blended smooth. Takes more time, done right.",
+      price: "$45",
+      duration: "",
     },
     {
-      name: "[Service 3, to be confirmed]",
-      description: "[Placeholder description. Confirm the service name and details with EJ.]",
-      price: "Price to be added",
-      duration: "Duration to be added",
+      name: "EJ Long Cut",
+      description: "For longer men's hair. Scissor work, natural shape.",
+      price: "$45",
+      duration: "",
+    },
+    {
+      name: "Senior Neighbor Cut (65+)",
+      description: "A gentle, careful cut for senior neighbors.",
+      price: "$30",
+      duration: "",
+    },
+    {
+      name: "Easy Buzz",
+      description: "Simple one-length buzz cut, clean and fast.",
+      price: "$30",
+      duration: "",
+    },
+    {
+      name: "Little Neighbor Cut (kids)",
+      description: "Patient, friendly haircuts for kids.",
+      price: "$30",
+      duration: "",
+    },
+    {
+      name: "Women's Style Cut",
+      description: "A styled cut for women, shaped to you.",
+      price: "$60",
+      duration: "",
+    },
+    {
+      name: "Beard Clean-Up",
+      description: "Beard trim and clean lines.",
+      price: "$20",
+      duration: "",
+    },
+    {
+      name: "Haircut + Beard Clean-Up Combo",
+      description: "Haircut and beard clean-up together. Save $5.",
+      price: "$50",
+      duration: "",
     },
   ],
   hours: [
-    { days: "Monday to Friday", time: "Hours to be added" },
-    { days: "Saturday", time: "Hours to be added" },
-    { days: "Sunday", time: "Hours to be added" },
+    { days: "By appointment", time: "Message me to book a time" },
   ],
-  location: "[Shop name and address to be added]",
-  phone: "[Phone number to be added]",
-  email: "[Email to be added]",
-  bookingUrl: "",
-  instagramUrl: "",
+  location: "I come to your home in Austin. No driving, no waiting at a shop.",
+  phone: "(908) 331-2387",
+  email: "",
+  bookingUrl: "https://www.instagram.com/j.j.sola",
+  instagramUrl: "https://www.instagram.com/j.j.sola",
   faqs: [
     {
       question: "How do I book an appointment?",
-      answer: "[Placeholder: add booking instructions once the booking link or phone number is confirmed.]",
+      answer:
+        "Book on Instagram DM @j.j.sola, or text (908) 331-2387 for questions.",
     },
     {
-      question: "Do you take walk-ins?",
-      answer: "[Placeholder: confirm walk-in policy with EJ.]",
+      question: "Where do you cut hair?",
+      answer: "I come to your home. No driving, no waiting at a shop.",
     },
     {
-      question: "What payment methods do you accept?",
-      answer: "[Placeholder: confirm payment methods with EJ.]",
+      question: "Are there any discounts?",
+      answer:
+        "New clients get $5 off the first haircut. Bring a neighbor and you both get $5 off. Your 12th haircut is free with the stamp card.",
     },
   ],
 };
