@@ -41,11 +41,14 @@ export default async function HomePage() {
               {content.services.map((service) => (
                 <article className="card" key={service.name}>
                   <h3>{service.name}</h3>
-                  <p>{service.description}</p>
-                  <div className="meta">
-                    <span className="price">{service.price}</span>
-                    <span>{service.duration}</span>
-                  </div>
+                  <div className="price">{service.price}</div>
+                  <details>
+                    <summary>More about this service</summary>
+                    <p>{service.description}</p>
+                  </details>
+                  <a className="book-link" href={content.bookingUrl}>
+                    Book
+                  </a>
                 </article>
               ))}
             </div>

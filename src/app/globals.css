@@ -58,7 +58,12 @@ section .lede { color: var(--muted); margin: 0 0 36px; max-width: 640px; }
 .card h3 { margin: 0 0 10px; font-size: 21px; font-weight: normal; color: var(--white); }
 .card p { color: var(--white); margin: 0 0 18px; }
 .card .meta { display: flex; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 14px; font-size: 15px; color: var(--white); }
-.card .price { color: var(--gold); font-weight: bold; }
+.card .price { color: var(--white); font-weight: bold; font-size: 30px; }
+.card .book-link { display: inline-block; margin-top: 16px; background: var(--gold); color: var(--ink); font-weight: bold; padding: 10px 22px; border-radius: 999px; text-decoration: none; }
+.card .book-link:hover { background: var(--ink); color: var(--white); }
+.card details { border-bottom: none; padding: 8px 0 0; }
+.card details summary { font-size: 15px; color: var(--white); text-decoration: underline; }
+.card details p { margin: 8px 0 0; }
 
 .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
 .photo-placeholder {
