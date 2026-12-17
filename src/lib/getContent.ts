@@ -7,6 +7,11 @@ import { siteContentQuery } from "@/sanity/queries";
  * Returns Sanity content when a project is configured and a Site Content
  * document exists. Otherwise returns clearly marked placeholder content,
  * so the site builds and previews before Sanity setup is finished.
+ *
+ * Sanity returns null for fields that exist in the schema but have not
+ * been filled in yet. Those nulls must not override the placeholder
+ * values, or list fields like services/hours/faqs become null and
+ * .map() crashes the build ("Cannot read properties of null").
  */
 export async function getContent(): Promise<SiteContent> {
   if (!isSanityConfigured) return placeholderContent;
@@ -20,7 +25,10 @@ export async function getContent(): Promise<SiteContent> {
       { next: { revalidate: 60, tags: ["siteContent"] } },
     );
     if (!data) return placeholderContent;
-    return { ...placeholderContent, ...data };
+    const filled = Object.fromEntries(
+      Object.entries(data).filter(([, value]) => value != null),
+    ) as Partial<SiteContent>;
+    return { ...placeholderContent, ...filled };
   } catch {
     return placeholderContent;
   }
