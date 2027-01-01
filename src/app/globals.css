@@ -73,11 +73,6 @@ section .lede { color: var(--muted); margin: 0 0 36px; max-width: 640px; }
 .card details p { margin: 8px 0 0; }
 
 .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
-.aveda-grid { display: grid; grid-template-columns: 1fr auto; gap: 36px; align-items: center; }
-.aveda-badge { display: inline-block; background: var(--white); color: var(--ink); border: 2px solid var(--gold); border-radius: 999px; padding: 6px 22px; font-family: Arial, Helvetica, sans-serif; font-weight: bold; letter-spacing: 0.18em; margin-bottom: 14px; }
-.aveda-photo { width: 100%; height: auto; display: block; border-radius: 18px; border: 1px solid var(--line); }
-.aveda-card-photo { width: 100%; height: auto; display: block; border-radius: 10px; margin-bottom: 12px; }
-@media (max-width: 720px) { .aveda-grid { grid-template-columns: 1fr; } }
 .photo-placeholder {
   border: 1px dashed var(--gold); color: var(--muted); min-height: 320px;
   display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px;
@@ -98,8 +93,3 @@ footer.site .wrap { display: flex; justify-content: space-between; gap: 16px; fl
 .parking-box p { color: var(--white); font-size: 19px; }
 .parking-box h3 { color: var(--white); }
 
-.aveda-logo-card { background: var(--white); border: none; border-radius: 6px; padding: 2px 3px; display: flex; align-items: center; justify-content: center; justify-self: start; }
-.aveda-logo { width: 220px; max-width: 220px; height: auto; display: block; }
-.card .aveda-logo-card { border-radius: 6px; padding: 2px 3px; margin-bottom: 12px; }
-.card .aveda-logo { width: 200px; max-width: 200px; }
-@media (max-width: 720px) { .aveda-logo { width: 160px; max-width: 160px; } .card .aveda-logo { width: 150px; max-width: 150px; } .aveda-logo-card { padding: 2px 3px; } }

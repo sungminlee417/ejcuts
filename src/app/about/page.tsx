@@ -1,4 +1,3 @@
-import { AVEDA_LOGO } from "@/lib/avedaLogo";
 import { EJ_LOGO, EJ_LOGO_WIDTH, EJ_LOGO_HEIGHT } from "@/lib/ejLogo";
 
 const POINTS = [
@@ -66,17 +65,6 @@ export default function AboutPage() {
             <div className="cards">
               {POINTS.map((point) => (
                 <article className="card" key={point.title}>
-                  {point.title === "Aveda products" ? (
-                    <div className="aveda-logo-card">
-                      <img
-                        className="aveda-logo"
-                        src={AVEDA_LOGO}
-                        alt="Aveda logo"
-                        width={960}
-                        height={360}
-                      />
-                    </div>
-                  ) : null}
                   <h3>{point.title}</h3>
                   <p>{point.text}</p>
                 </article>

@@ -1,6 +1,5 @@
 import { getContent } from "@/lib/getContent";
 import BookingForm from "./BookingForm";
-import { AVEDA_LOGO } from "@/lib/avedaLogo";
 import { EJ_LOGO, EJ_LOGO_WIDTH, EJ_LOGO_HEIGHT } from "@/lib/ejLogo";
 
 export default async function HomePage() {
@@ -69,7 +68,7 @@ export default async function HomePage() {
         </section>
 
         <section id="aveda">
-          <div className="wrap aveda-grid">
+          <div className="wrap">
             <div>
               <h2>Aveda Products</h2>
               <p className="lede">
@@ -79,15 +78,6 @@ export default async function HomePage() {
                 They feel gentle and smell good. Ask EJ which product is
                 good for your hair or skin.
               </p>
-            </div>
-            <div className="aveda-logo-card">
-              <img
-                className="aveda-logo"
-                src={AVEDA_LOGO}
-                alt="Aveda logo"
-                width={960}
-                height={360}
-              />
             </div>
           </div>
         </section>
