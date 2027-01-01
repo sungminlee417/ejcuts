@@ -82,10 +82,6 @@ export default function AboutPage() {
               </a>
             </p>
             <p>When you call, please ask for EJ.</p>
-            <p className="offer-banner">
-              First-time clients with EJ: <strong>$10 off</strong> any
-              service over $20. Mention the offer when you book or call.
-            </p>
             <div className="parking-box">
               <h3>Map &amp; Parking</h3>
               <p>

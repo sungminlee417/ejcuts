@@ -117,12 +117,7 @@ export const placeholderContent: SiteContent = {
     {
       question: "How do I book an appointment?",
       answer:
-        "Book on Google Calendar on this website, or call Mary's Hair Studio at (512) 477-7068 and ask for EJ. Mention the first-time offer when you book or call.",
-    },
-    {
-      question: "Is there a first-time offer?",
-      answer:
-        "Yes. First-time clients with EJ get $10 off any service over $20. Please mention the offer when you book on Google Calendar or call Mary's Hair Studio.",
+        "Book on Google Calendar on this website, or call Mary's Hair Studio at (512) 477-7068 and ask for EJ.",
     },
     {
       question: "Are walk-ins welcome?",

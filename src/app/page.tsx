@@ -30,10 +30,6 @@ export default async function HomePage() {
           <a className="button" href="https://www.instagram.com/j.j.sola">
             Instagram @j.j.sola
           </a>
-          <p className="offer-banner">
-            First-time clients with EJ: <strong>$10 off</strong> any
-            service over $20. Mention the offer when you book or call.
-          </p>
         </div>
 
         <section id="services">
@@ -42,7 +38,7 @@ export default async function HomePage() {
             <p className="lede">
               Services by EJ at Mary&apos;s Hair Studio. Prices can change
               by hair length and density. Please call Mary&apos;s to
-              confirm your price. First-time clients with EJ get $10 off any service over $20.
+              confirm your price.
             </p>
             <div className="cards">
               {content.services.map((service) => (
@@ -148,11 +144,6 @@ export default async function HomePage() {
                   {hour.days}: {hour.time}
                 </p>
               ))}
-              <p className="offer-banner">
-                First-time clients with EJ: <strong>$10 off</strong> any
-                service over $20. Mention the offer when you book on
-                Google Calendar or call Mary&apos;s.
-              </p>
               <p>
                 <a className="button" href="https://www.instagram.com/j.j.sola">
                   See EJ&apos;s work on Instagram @j.j.sola
