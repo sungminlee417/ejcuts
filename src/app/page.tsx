@@ -40,12 +40,6 @@ export default async function HomePage() {
           />
           <div className="tagline">{content.tagline}</div>
           <p>{content.heroSubheading}</p>
-          <a className="button" href="#book">
-            Book with EJ
-          </a>{" "}
-          <a className="button" href="https://www.instagram.com/j.j.sola">
-            Instagram @j.j.sola
-          </a>
         </div>
 
         <section id="services">
