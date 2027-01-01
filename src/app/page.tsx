@@ -12,6 +12,7 @@ export default async function HomePage() {
             <a href="#services">Services</a>
             <a href="/about">About</a>
             <a href="#book">Book</a>
+            <a href="#parking">Parking</a>
             <a href="#faq">FAQ</a>
           </nav>
         </div>
@@ -24,7 +25,14 @@ export default async function HomePage() {
           <p>{content.heroSubheading}</p>
           <a className="button" href="#book">
             Book with EJ
+          </a>{" "}
+          <a className="button" href="https://www.instagram.com/j.j.sola">
+            Instagram @j.j.sola
           </a>
+          <p className="offer-banner">
+            First-time clients with EJ: <strong>$10 off</strong> any
+            service over $20. Mention the offer when you book or call.
+          </p>
         </div>
 
         <section id="services">
@@ -33,7 +41,7 @@ export default async function HomePage() {
             <p className="lede">
               Services by EJ at Mary&apos;s Hair Studio. Prices can change
               by hair length and density. Please call Mary&apos;s to
-              confirm your price.
+              confirm your price. First-time clients with EJ get $10 off any service over $20.
             </p>
             <div className="cards">
               {content.services.map((service) => (
@@ -138,14 +146,46 @@ export default async function HomePage() {
                   {hour.days}: {hour.time}
                 </p>
               ))}
-              {content.instagramUrl ? (
-                <p>
-                  See photos on{" "}
-                  <a href={content.instagramUrl}>Instagram @j.j.sola</a>
-                </p>
-              ) : null}
+              <p className="offer-banner">
+                First-time clients with EJ: <strong>$10 off</strong> any
+                service over $20. Mention the offer when you book on
+                Google Calendar or call Mary&apos;s.
+              </p>
+              <p>
+                <a className="button" href="https://www.instagram.com/j.j.sola">
+                  See EJ&apos;s work on Instagram @j.j.sola
+                </a>
+              </p>
             </div>
             <BookingForm />
+          </div>
+        </section>
+
+        <section id="parking">
+          <div className="wrap">
+            <h2>Map &amp; Parking</h2>
+            <p className="lede">
+              Mary&apos;s Hair Studio, 1508 Lavaca St, Austin, TX 78701.
+            </p>
+            <div className="parking-box">
+              <p>
+                Client parking available by the garage exit on 16th St.
+                Look for Mary&apos;s Hair Studio signs. Please call{" "}
+                <a href="tel:+15124777068">(512) 477-7068</a> for
+                directions.
+              </p>
+              <p>
+                <a
+                  className="button"
+                  href="https://www.google.com/maps/search/?api=1&query=Mary%27s+Hair+Studio+1508+Lavaca+St+Austin+TX+78701"
+                >
+                  Get Directions on Google Maps
+                </a>{" "}
+                <a className="button" href="tel:+15124777068">
+                  Call Mary&apos;s (512) 477-7068
+                </a>
+              </p>
+            </div>
           </div>
         </section>
 
@@ -168,6 +208,11 @@ export default async function HomePage() {
             {content.brandName}. {content.tagline}.
           </span>
           <span>Licensed stylist in Austin, Texas.</span>
+          <span>
+            <a href="https://www.instagram.com/j.j.sola">
+              See EJ&apos;s work on Instagram @j.j.sola
+            </a>
+          </span>
         </div>
       </footer>
     </>

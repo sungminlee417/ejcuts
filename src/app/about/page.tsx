@@ -34,6 +34,7 @@ export default function AboutPage() {
             <a href="/">Home</a>
             <a href="/#services">Services</a>
             <a href="/#book">Book</a>
+          <a href="/#parking">Parking</a>
             <a href="/#faq">FAQ</a>
           </nav>
         </div>
@@ -77,6 +78,34 @@ export default function AboutPage() {
               </a>
             </p>
             <p>When you call, please ask for EJ.</p>
+            <p className="offer-banner">
+              First-time clients with EJ: <strong>$10 off</strong> any
+              service over $20. Mention the offer when you book or call.
+            </p>
+            <div className="parking-box">
+              <h3>Map &amp; Parking</h3>
+              <p>
+                Mary&apos;s Hair Studio, 1508 Lavaca St, Austin, TX 78701.
+                Client parking available by the garage exit on 16th St.
+                Look for Mary&apos;s Hair Studio signs. Please call{" "}
+                <a href="tel:+15124777068">(512) 477-7068</a> for
+                directions.
+              </p>
+              <p>
+                <a
+                  className="button"
+                  href="https://www.google.com/maps/search/?api=1&query=Mary%27s+Hair+Studio+1508+Lavaca+St+Austin+TX+78701"
+                >
+                  Get Directions on Google Maps
+                </a>{" "}
+                <a
+                  className="button"
+                  href="https://www.instagram.com/j.j.sola"
+                >
+                  See EJ&apos;s work on Instagram @j.j.sola
+                </a>
+              </p>
+            </div>
           </div>
         </section>
       </main>
@@ -85,6 +114,11 @@ export default function AboutPage() {
         <div className="wrap">
           <span>EJ Cuts. EJ at Mary&apos;s Hair Studio.</span>
           <span>1508 Lavaca St, Austin, TX 78701.</span>
+          <span>
+            <a href="https://www.instagram.com/j.j.sola">
+              Instagram @j.j.sola
+            </a>
+          </span>
         </div>
       </footer>
     </>

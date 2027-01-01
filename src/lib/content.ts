@@ -117,11 +117,26 @@ export const placeholderContent: SiteContent = {
     {
       question: "How do I book an appointment?",
       answer:
-        "Book on Google Calendar on this website, or call Mary's Hair Studio at (512) 477-7068 and ask for EJ.",
+        "Book on Google Calendar on this website, or call Mary's Hair Studio at (512) 477-7068 and ask for EJ. Mention the first-time offer when you book or call.",
+    },
+    {
+      question: "Is there a first-time offer?",
+      answer:
+        "Yes. First-time clients with EJ get $10 off any service over $20. Please mention the offer when you book on Google Calendar or call Mary's Hair Studio.",
+    },
+    {
+      question: "Are walk-ins welcome?",
+      answer:
+        "Walk-ins are welcome when EJ is working, but an appointment is best. EJ's hours are Monday, Wednesday, Thursday, and Friday 9am-5pm, and Saturday 9am-4pm. Tuesday off. Sunday closed.",
     },
     {
       question: "Where is EJ?",
       answer: "EJ works at Mary's Hair Studio, 1508 Lavaca St, Austin, TX 78701.",
+    },
+    {
+      question: "Where do I park?",
+      answer:
+        "Client parking available by the garage exit on 16th St. Look for Mary's Hair Studio signs. Please call (512) 477-7068 for directions.",
     },
     {
       question: "What are EJ's hours?",
