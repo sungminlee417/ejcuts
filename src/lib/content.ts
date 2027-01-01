@@ -113,6 +113,10 @@ export const placeholderContent: SiteContent = {
     { days: "Saturday", time: "9am-4pm" },
     { days: "Tuesday", time: "Off" },
     { days: "Sunday", time: "Closed" },
+    {
+      days: "Holidays",
+      time: "Closed January 1, July 4, Thanksgiving Day, Christmas Day, and Easter Day",
+    },
   ],
   location: "Mary's Hair Studio, 1508 Lavaca St, Austin, TX 78701",
   phone: "(512) 477-7068",
@@ -128,7 +132,7 @@ export const placeholderContent: SiteContent = {
     {
       question: "Are walk-ins welcome?",
       answer:
-        "Walk-ins are welcome when EJ is working, but an appointment is best. EJ's hours are Monday, Wednesday, Thursday, and Friday 9am-5pm, and Saturday 9am-4pm. Tuesday off. Sunday closed.",
+        "Walk-ins are welcome when EJ is working, but an appointment is best. EJ's hours are Monday, Wednesday, Thursday, and Friday 9am-5pm, and Saturday 9am-4pm. Tuesday off. Sunday closed. Closed January 1, July 4, Thanksgiving Day, Christmas Day, and Easter Day.",
     },
     {
       question: "Where is EJ?",
@@ -142,7 +146,7 @@ export const placeholderContent: SiteContent = {
     {
       question: "What are EJ's hours?",
       answer:
-        "Monday, Wednesday, Thursday, and Friday 9am-5pm. Saturday 9am-4pm. Tuesday off. Sunday closed.",
+        "Monday, Wednesday, Thursday, and Friday 9am-5pm. Saturday 9am-4pm. Tuesday off. Sunday closed. Closed January 1, July 4, Thanksgiving Day, Christmas Day, and Easter Day.",
     },
     {
       question: "Are prices exact?",
