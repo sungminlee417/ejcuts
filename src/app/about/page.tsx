@@ -1,3 +1,5 @@
+import { AVEDA_LOGO } from "@/lib/avedaLogo";
+
 const POINTS = [
   {
     title: "Kind and patient",
@@ -53,13 +55,15 @@ export default function AboutPage() {
               {POINTS.map((point) => (
                 <article className="card" key={point.title}>
                   {point.title === "Aveda products" ? (
-                    <img
-                      className="aveda-card-photo"
-                      src="/aveda-products.svg"
-                      alt="Aveda products for hair and facial services"
-                      width={1200}
-                      height={900}
-                    />
+                    <div className="aveda-logo-card">
+                      <img
+                        className="aveda-logo"
+                        src={AVEDA_LOGO}
+                        alt="Aveda logo"
+                        width={960}
+                        height={360}
+                      />
+                    </div>
                   ) : null}
                   <h3>{point.title}</h3>
                   <p>{point.text}</p>

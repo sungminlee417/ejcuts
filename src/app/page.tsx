@@ -1,5 +1,6 @@
 import { getContent } from "@/lib/getContent";
 import BookingForm from "./BookingForm";
+import { AVEDA_LOGO } from "@/lib/avedaLogo";
 
 export default async function HomePage() {
   const content = await getContent();
@@ -64,7 +65,6 @@ export default async function HomePage() {
         <section id="aveda">
           <div className="wrap aveda-grid">
             <div>
-              <div className="aveda-badge">AVEDA</div>
               <h2>Aveda Products</h2>
               <p className="lede">
                 At Mary&apos;s Hair Studio, EJ uses Aveda products for hair
@@ -74,13 +74,15 @@ export default async function HomePage() {
                 good for your hair or skin.
               </p>
             </div>
-            <img
-              className="aveda-photo"
-              src="/aveda-products.svg"
-              alt="Aveda products for hair and facial services"
-              width={1200}
-              height={900}
-            />
+            <div className="aveda-logo-card">
+              <img
+                className="aveda-logo"
+                src={AVEDA_LOGO}
+                alt="Aveda logo"
+                width={960}
+                height={360}
+              />
+            </div>
           </div>
         </section>
 
