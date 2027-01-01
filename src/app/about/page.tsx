@@ -12,7 +12,7 @@ const POINTS = [
   },
   {
     title: "Services",
-    text: "Men's haircuts, women's haircuts, kids' haircuts, perms, color, facials, manicures, pedicures, and waxing.",
+    text: "Men's haircuts, women's haircuts, kids' haircuts, shampoo & blow dry, perms, color, facials, manicures, pedicures, and waxing.",
   },
   {
     title: "Aveda products",

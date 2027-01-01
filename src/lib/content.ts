@@ -36,10 +36,10 @@ export const placeholderContent: SiteContent = {
   tagline: "EJ at Mary's Hair Studio",
   heroHeading: "EJ CUTS",
   heroSubheading:
-    "EJ at Mary's Hair Studio, 1508 Lavaca St, Austin, TX 78701. Haircuts, perm, color, facial, manicure, pedicure, and waxing.",
+    "EJ at Mary's Hair Studio, 1508 Lavaca St, Austin, TX 78701. Haircuts, shampoo & blow dry, perm, color, facial, manicure, pedicure, and waxing.",
   aboutHeading: "Meet EJ",
   aboutBody:
-    "I am EJ, a licensed hair stylist in Austin. I now work at Mary's Hair Studio, 1508 Lavaca St, Austin, TX 78701. I am kind and patient. I listen carefully to what you want, and I take my time to do it right. I do men's haircuts, women's haircuts, kids' haircuts, perms, color, facials, manicures, pedicures, and waxing. For facial services, we use Aveda products. Mary's is an Aveda salon, and we use Aveda products in our services.",
+    "I am EJ, a licensed hair stylist in Austin. I now work at Mary's Hair Studio, 1508 Lavaca St, Austin, TX 78701. I am kind and patient. I listen carefully to what you want, and I take my time to do it right. I do men's haircuts, women's haircuts, kids' haircuts, shampoo & blow dry, perms, color, facials, manicures, pedicures, and waxing. For facial services, we use Aveda products. Mary's is an Aveda salon, and we use Aveda products in our services.",
   services: [
     {
       name: "Men's Haircut",
@@ -57,6 +57,12 @@ export const placeholderContent: SiteContent = {
       name: "Kids' Haircut",
       description: "Patient, friendly haircuts for kids.",
       price: "$25+",
+      duration: "",
+    },
+    {
+      name: "Shampoo & Blow Dry",
+      description: "Shampoo, blow dry, smooth finish with Aveda products.",
+      price: "$50+",
       duration: "",
     },
     {
