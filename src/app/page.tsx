@@ -1,6 +1,7 @@
 import { getContent } from "@/lib/getContent";
 import BookingForm from "./BookingForm";
 import { AVEDA_LOGO } from "@/lib/avedaLogo";
+import { EJ_LOGO, EJ_LOGO_WIDTH, EJ_LOGO_HEIGHT } from "@/lib/ejLogo";
 
 export default async function HomePage() {
   const content = await getContent();
@@ -9,6 +10,16 @@ export default async function HomePage() {
     <>
       <header className="site">
         <div className="wrap">
+          <a className="brand brand-with-logo" href="/" aria-label="EJ Cuts home">
+            <img
+              className="ej-logo-header"
+              src={EJ_LOGO}
+              alt="EJ logo"
+              width={EJ_LOGO_WIDTH}
+              height={EJ_LOGO_HEIGHT}
+            />
+            <span className="brand-text">EJ CUTS</span>
+          </a>
           <nav>
             <a href="#services">Services</a>
             <a href="/about">About</a>
@@ -21,6 +32,13 @@ export default async function HomePage() {
 
       <main>
         <div className="hero wrap">
+          <img
+            className="ej-logo-hero"
+            src={EJ_LOGO}
+            alt="EJ logo — scissors, face, and leaves"
+            width={EJ_LOGO_WIDTH}
+            height={EJ_LOGO_HEIGHT}
+          />
           <div className="tagline">{content.tagline}</div>
           <h1>{content.heroHeading}</h1>
           <p>{content.heroSubheading}</p>

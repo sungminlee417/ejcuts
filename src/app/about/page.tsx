@@ -1,4 +1,5 @@
 import { AVEDA_LOGO } from "@/lib/avedaLogo";
+import { EJ_LOGO, EJ_LOGO_WIDTH, EJ_LOGO_HEIGHT } from "@/lib/ejLogo";
 
 const POINTS = [
   {
@@ -32,6 +33,16 @@ export default function AboutPage() {
     <>
       <header className="site">
         <div className="wrap">
+          <a className="brand brand-with-logo" href="/" aria-label="EJ Cuts home">
+            <img
+              className="ej-logo-header"
+              src={EJ_LOGO}
+              alt="EJ logo"
+              width={EJ_LOGO_WIDTH}
+              height={EJ_LOGO_HEIGHT}
+            />
+            <span className="brand-text">EJ CUTS</span>
+          </a>
           <nav>
             <a href="/">Home</a>
             <a href="/#services">Services</a>
