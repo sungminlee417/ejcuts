@@ -37,11 +37,10 @@ export default function AboutPage() {
             <img
               className="ej-logo-header"
               src={EJ_LOGO}
-              alt="EJ logo"
+              alt="EJ Cuts"
               width={EJ_LOGO_WIDTH}
               height={EJ_LOGO_HEIGHT}
             />
-            <span className="brand-text">EJ CUTS</span>
           </a>
           <nav>
             <a href="/">Home</a>

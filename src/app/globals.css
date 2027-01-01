@@ -32,10 +32,10 @@ header.site .wrap {
 .brand { font-size: 28px; font-weight: bold; letter-spacing: 0.04em; text-decoration: none; }
 .brand-with-logo { display: inline-flex; align-items: center; gap: 12px; }
 .brand-text { color: var(--ink); }
-.ej-logo-header { width: 64px; height: auto; display: block; }
+.ej-logo-header { width: 76px; height: auto; display: block; }
 .ej-logo-hero { width: 220px; max-width: 60vw; height: auto; display: block; margin: 0 auto 10px; }
 @media (max-width: 720px) {
-  .ej-logo-header { width: 52px; }
+  .ej-logo-header { width: 62px; }
   .brand { font-size: 23px; }
   .ej-logo-hero { width: 170px; }
   nav a { margin-left: 14px; }
