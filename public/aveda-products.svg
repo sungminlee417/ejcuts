@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Aveda products for hair and facial services">
+  <rect width="1200" height="900" fill="#f7f3e8"/>
+  <circle cx="980" cy="150" r="260" fill="#c9d6e2" opacity="0.55"/>
+  <circle cx="150" cy="760" r="300" fill="#d9b45c" opacity="0.28"/>
+  <g fill="#4a7c59">
+    <path d="M60 430 Q220 250 420 300 Q300 480 60 430Z"/>
+    <path d="M180 300 Q260 90 430 60 Q430 280 180 300Z" fill="#609669"/>
+    <path d="M1140 430 Q980 250 780 300 Q900 480 1140 430Z" fill="#609669"/>
+    <path d="M1020 300 Q940 90 770 60 Q770 280 1020 300Z"/>
+    <path d="M90 700 Q300 610 430 700 Q280 800 90 700Z" fill="#7aa878"/>
+    <path d="M1110 700 Q900 610 770 700 Q920 800 1110 700Z" fill="#346648"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="5" opacity="0.75">
+    <path d="M80 425 Q250 360 405 305" fill="none"/>
+    <path d="M1120 425 Q950 360 795 305" fill="none"/>
+  </g>
+  <rect x="180" y="760" width="840" height="32" rx="16" fill="#12325e"/>
+  <!-- left bottle -->
+  <rect x="388" y="232" width="54" height="100" rx="12" fill="#12325e"/>
+  <rect x="388" y="204" width="92" height="34" rx="14" fill="#12325e"/>
+  <rect x="300" y="330" width="230" height="430" rx="42" fill="#ffffff" stroke="#12325e" stroke-opacity="0.25" stroke-width="3"/>
+  <rect x="328" y="420" width="174" height="270" rx="24" fill="#eef2eb"/>
+  <path d="M365 545 Q415 475 475 500 Q445 575 365 545Z" fill="#4a7c59"/>
+  <g fill="#12325e" opacity="0.45"><rect x="355" y="600" width="120" height="12" rx="6"/><rect x="372" y="634" width="86" height="12" rx="6"/><rect x="362" y="668" width="106" height="12" rx="6"/></g>
+  <!-- center bottle -->
+  <rect x="663" y="162" width="54" height="112" rx="12" fill="#12325e"/>
+  <rect x="663" y="132" width="100" height="36" rx="14" fill="#12325e"/>
+  <rect x="560" y="270" width="260" height="490" rx="42" fill="#c9d6e2" stroke="#12325e" stroke-opacity="0.25" stroke-width="3"/>
+  <rect x="588" y="360" width="204" height="330" rx="24" fill="#ffffff"/>
+  <path d="M635 500 Q690 425 755 452 Q720 532 635 500Z" fill="#4a7c59"/>
+  <g fill="#12325e" opacity="0.45"><rect x="625" y="560" width="130" height="12" rx="6"/><rect x="645" y="594" width="90" height="12" rx="6"/><rect x="635" y="628" width="110" height="12" rx="6"/></g>
+  <!-- jar -->
+  <rect x="850" y="468" width="230" height="70" rx="26" fill="#d9b45c"/>
+  <rect x="850" y="520" width="230" height="240" rx="48" fill="#ffffff" stroke="#12325e" stroke-opacity="0.25" stroke-width="3"/>
+  <path d="M900 640 Q950 570 1010 595 Q980 670 900 640Z" fill="#4a7c59"/>
+  <g fill="#12325e" opacity="0.45"><rect x="905" y="685" width="120" height="11" rx="5"/><rect x="925" y="715" width="80" height="11" rx="5"/></g>
+  <!-- badge -->
+  <rect x="390" y="52" width="420" height="112" rx="56" fill="#ffffff" stroke="#d9b45c" stroke-width="6"/>
+  <text x="600" y="130" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="4" fill="#12325e">AVEDA</text>
+</svg>

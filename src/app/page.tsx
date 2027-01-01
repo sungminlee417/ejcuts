@@ -54,15 +54,25 @@ export default async function HomePage() {
         </section>
 
         <section id="aveda">
-          <div className="wrap">
-            <h2>Aveda Products</h2>
-            <p className="lede">
-              At Mary&apos;s Hair Studio, EJ uses Aveda products for hair
-              and facial services. For facial products, we use Aveda.
-              Aveda products have a naturally derived, plant-based image.
-              They feel gentle and smell good. Ask EJ which product is
-              good for your hair or skin.
-            </p>
+          <div className="wrap aveda-grid">
+            <div>
+              <div className="aveda-badge">AVEDA</div>
+              <h2>Aveda Products</h2>
+              <p className="lede">
+                At Mary&apos;s Hair Studio, EJ uses Aveda products for hair
+                and facial services. For facial products, we use Aveda.
+                Aveda products have a naturally derived, plant-based image.
+                They feel gentle and smell good. Ask EJ which product is
+                good for your hair or skin.
+              </p>
+            </div>
+            <img
+              className="aveda-photo"
+              src="/aveda-products.svg"
+              alt="Aveda products for hair and facial services"
+              width={1200}
+              height={900}
+            />
           </div>
         </section>
 

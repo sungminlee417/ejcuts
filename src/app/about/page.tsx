@@ -51,6 +51,15 @@ export default function AboutPage() {
             <div className="cards">
               {POINTS.map((point) => (
                 <article className="card" key={point.title}>
+                  {point.title === "Aveda products" ? (
+                    <img
+                      className="aveda-card-photo"
+                      src="/aveda-products.svg"
+                      alt="Aveda products for hair and facial services"
+                      width={1200}
+                      height={900}
+                    />
+                  ) : null}
                   <h3>{point.title}</h3>
                   <p>{point.text}</p>
                 </article>
