@@ -22,8 +22,8 @@ export default async function HomePage() {
           <div className="tagline">{content.tagline}</div>
           <h1>{content.heroHeading}</h1>
           <p>{content.heroSubheading}</p>
-          <a className="button" href={content.bookingUrl}>
-            Book a haircut
+          <a className="button" href="#book">
+            Book with EJ
           </a>
         </div>
 
@@ -31,8 +31,9 @@ export default async function HomePage() {
           <div className="wrap">
             <h2>Services</h2>
             <p className="lede">
-              New clients get $5 off the first haircut. Bring a neighbor
-              and you both get $5 off. Your 12th haircut is free.
+              Services by EJ at Mary&apos;s Hair Studio. Prices can change
+              by hair length and density. Please call Mary&apos;s to
+              confirm your price.
             </p>
             <div className="cards">
               {content.services.map((service) => (
@@ -43,12 +44,25 @@ export default async function HomePage() {
                     <summary>More about this service</summary>
                     <p>{service.description}</p>
                   </details>
-                  <a className="book-link" href={content.bookingUrl}>
+                  <a className="book-link" href="#book">
                     Book
                   </a>
                 </article>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section id="aveda">
+          <div className="wrap">
+            <h2>Aveda Products</h2>
+            <p className="lede">
+              At Mary&apos;s Hair Studio, EJ uses Aveda products for hair
+              and facial services. For facial products, we use Aveda.
+              Aveda products have a naturally derived, plant-based image.
+              They feel gentle and smell good. Ask EJ which product is
+              good for your hair or skin.
+            </p>
           </div>
         </section>
 
@@ -95,20 +109,28 @@ export default async function HomePage() {
             <div>
               <h2>Book here</h2>
               <p className="lede">
-                Book right here: tap the button and pick a free time on
-                Google Calendar, Monday to Sunday, 10am to 6pm. Or fill
-                in the form to text EJ instead.
+                Two ways to book: book on Google Calendar, or call
+                Mary&apos;s Hair Studio and ask for EJ.
               </p>
               <p>
                 <a className="button" href={content.bookingUrl}>
                   Book on Google Calendar
+                </a>{" "}
+                <a className="button" href="tel:+15124777068">
+                  Call Mary&apos;s (512) 477-7068
                 </a>
               </p>
               <p>{content.location}</p>
-              <p>Phone: {content.phone}</p>
+              <p>Phone: {content.phone} — ask for EJ</p>
+              <h3>EJ&apos;s hours</h3>
+              {content.hours.map((hour) => (
+                <p key={hour.days}>
+                  {hour.days}: {hour.time}
+                </p>
+              ))}
               {content.instagramUrl ? (
                 <p>
-                  See haircut photos on{" "}
+                  See photos on{" "}
                   <a href={content.instagramUrl}>Instagram @j.j.sola</a>
                 </p>
               ) : null}

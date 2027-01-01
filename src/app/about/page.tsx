@@ -1,23 +1,23 @@
 const POINTS = [
   {
-    title: "Short and kind",
-    text: "Hi, I am EJ. I love cutting hair. I listen first, then I cut. No rush, no pressure — just the haircut you want.",
+    title: "Kind and patient",
+    text: "Hi, I am EJ. I listen first, then I work. No rush, no pressure — just the service you want.",
   },
   {
-    title: "Experience",
-    text: "I am a licensed stylist with years of experience in Austin shops. Now I bring the shop to your home.",
+    title: "At Mary's Hair Studio",
+    text: "I am a licensed stylist in Austin. I now work at Mary's Hair Studio, 1508 Lavaca St, Austin, TX 78701.",
   },
   {
-    title: "For neighbors",
-    text: "I live in Austin, and I cut hair for my neighbors. Friendly, careful, and easy — right at your home.",
+    title: "Services",
+    text: "Men's haircuts, women's haircuts, kids' haircuts, perms, color, facials, manicures, pedicures, and waxing.",
   },
   {
-    title: "For seniors and kids",
-    text: "I am patient with seniors and kids. We go slow, we talk, and you feel comfortable.",
+    title: "Aveda products",
+    text: "For facial services, we use Aveda products. Mary's is an Aveda salon. Aveda products have a naturally derived, plant-based image, feel gentle, and smell good. Ask EJ which product is good for your hair or skin.",
   },
   {
-    title: "Skill",
-    text: "Fades, classic cuts, long hair, beard trims — I take my time and check every detail before I finish.",
+    title: "For kids too",
+    text: "I am patient with kids. We go slow, we talk, and you feel comfortable.",
   },
   {
     title: "Simple promise",
@@ -43,6 +43,11 @@ export default function AboutPage() {
         <section>
           <div className="wrap">
             <h2>About EJ</h2>
+            <p className="lede">
+              EJ at Mary&apos;s Hair Studio, 1508 Lavaca St, Austin, TX
+              78701. Monday, Wednesday, Thursday, and Friday 9am-5pm.
+              Saturday 9am-4pm. Tuesday off. Sunday closed.
+            </p>
             <div className="cards">
               {POINTS.map((point) => (
                 <article className="card" key={point.title}>
@@ -56,17 +61,21 @@ export default function AboutPage() {
                 className="button"
                 href="https://calendar.app.google/Bu9K49zTCfC7PbB87"
               >
-                Book a haircut
+                Book on Google Calendar
+              </a>{" "}
+              <a className="button" href="tel:+15124777068">
+                Call Mary&apos;s (512) 477-7068
               </a>
             </p>
+            <p>When you call, please ask for EJ.</p>
           </div>
         </section>
       </main>
 
       <footer className="site">
         <div className="wrap">
-          <span>EJ Cuts. Licensed hair stylist — I come to your home.</span>
-          <span>Licensed stylist in Austin, Texas.</span>
+          <span>EJ Cuts. EJ at Mary&apos;s Hair Studio.</span>
+          <span>1508 Lavaca St, Austin, TX 78701.</span>
         </div>
       </footer>
     </>
