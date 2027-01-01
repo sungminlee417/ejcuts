@@ -39,7 +39,6 @@ export default async function HomePage() {
             height={EJ_LOGO_HEIGHT}
           />
           <div className="tagline">{content.tagline}</div>
-          <h1>{content.heroHeading}</h1>
           <p>{content.heroSubheading}</p>
           <a className="button" href="#book">
             Book with EJ
