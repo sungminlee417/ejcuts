@@ -47,14 +47,14 @@ nav a:hover { color: var(--gold); }
   position: relative; overflow: hidden; text-align: center;
   padding: 44px 0 34px;
 }
-/* Watercolor plumeria: bigger, white-yellow petals, under/behind the
-   letters. Flowers + leaves only, alpha-feathered irregular edges baked
-   into the image, so no square/rectangle shape shows. */
+/* Realistic plumeria: bigger, white-yellow petals + green leaves,
+   transparent cut-out under/behind the letters. No background/scenery,
+   no square/rectangle shape. */
 .hero-flower {
   position: absolute; left: 50%; top: 50%;
-  width: 560px; max-width: 96vw; height: auto; opacity: 1;
+  width: 660px; max-width: 98vw; height: auto; opacity: 1;
   pointer-events: none; filter: saturate(1.18);
-  transform: translate(-62%, -50%) rotate(-6deg);
+  transform: translate(-50%, -50%) rotate(-4deg);
 }
 .hero-inner { position: relative; z-index: 1; }
 /* Soft light wash behind the letters only, so text stays readable
@@ -62,7 +62,7 @@ nav a:hover { color: var(--gold); }
 .hero-inner::before {
   content: ""; position: absolute; inset: -14px 6%; z-index: -1;
   background: radial-gradient(ellipse at center,
-    rgba(238, 244, 248, 0.66) 0%,
+    rgba(238, 244, 248, 0.72) 0%,
     rgba(238, 244, 248, 0.34) 55%,
     rgba(238, 244, 248, 0) 78%);
   border-radius: 50%;
@@ -71,7 +71,7 @@ nav a:hover { color: var(--gold); }
 .flower-section { position: relative; overflow: hidden; }
 .section-flower {
   position: absolute; right: -60px; top: 50%;
-  width: 380px; height: auto; pointer-events: none;
+  width: 430px; height: auto; pointer-events: none;
   transform: translateY(-50%) scaleX(-1); opacity: 0.98;
   filter: saturate(1.18);
 }
@@ -87,10 +87,10 @@ nav a:hover { color: var(--gold); }
 }
 @media (max-width: 720px) {
   .hero-flower {
-    width: 440px; max-width: 118vw; opacity: 0.94;
-    transform: translate(-58%, -50%) rotate(-6deg);
+    width: 540px; max-width: 132vw; opacity: 0.92;
+    transform: translate(-50%, -50%) rotate(-4deg);
   }
-  .section-flower { right: -90px; width: 280px; opacity: 0.82; }
+  .section-flower { right: -90px; width: 320px; opacity: 0.85; }
 }
 .hero .tagline { color: #0a1f44; font-size: 20px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; }
 .hero h1 { font-size: clamp(48px, 8vw, 84px); line-height: 1.1; margin: 18px 0; font-weight: bold; color: var(--gold); letter-spacing: 0.02em; }
