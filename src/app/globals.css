@@ -47,39 +47,23 @@ nav a:hover { color: var(--gold); }
   position: relative; overflow: hidden; text-align: center;
   padding: 36px 0 20px;
 }
+/* Watercolor plumeria: flowers + leaves only, alpha-feathered irregular
+   edges baked into the image, so no square/rectangle shape shows. */
 .hero-flower {
-  position: absolute; inset: 0; width: 100%; height: 100%;
-  object-fit: cover; object-position: left center;
-  opacity: 0.55; pointer-events: none;
-}
-.hero::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(90deg,
-    rgba(201, 214, 226, 0.18) 0%,
-    rgba(201, 214, 226, 0.72) 42%,
-    rgba(201, 214, 226, 0.9) 72%,
-    rgba(201, 214, 226, 0.82) 100%);
+  position: absolute; left: -46px; bottom: -70px;
+  width: 300px; height: auto; opacity: 0.95; pointer-events: none;
 }
 .hero-inner { position: relative; z-index: 1; }
 .flower-section { position: relative; overflow: hidden; }
 .section-flower {
-  position: absolute; top: 0; right: 0; height: 100%;
-  width: min(560px, 58%); object-fit: cover; object-position: left center;
-  transform: scaleX(-1); opacity: 0.34; pointer-events: none;
-  /* Mask is flipped with the image: fades the edge nearest the text. */
-  -webkit-mask-image: linear-gradient(90deg, black 58%, transparent 100%);
-  mask-image: linear-gradient(90deg, black 58%, transparent 100%);
+  position: absolute; right: -40px; top: 50%;
+  width: 260px; height: auto; pointer-events: none;
+  transform: translateY(-50%) scaleX(-1); opacity: 0.9;
 }
 .flower-section-inner { position: relative; z-index: 1; }
 @media (max-width: 720px) {
-  .hero-flower { object-position: 16% center; opacity: 0.4; }
-  .hero::after {
-    background: linear-gradient(180deg,
-      rgba(201, 214, 226, 0.55) 0%,
-      rgba(201, 214, 226, 0.88) 58%,
-      rgba(201, 214, 226, 0.94) 100%);
-  }
-  .section-flower { width: 85%; opacity: 0.18; }
+  .hero-flower { left: -58px; bottom: -56px; width: 190px; opacity: 0.62; }
+  .section-flower { right: -70px; width: 190px; opacity: 0.5; }
 }
 .hero .tagline { color: #0a1f44; font-size: 20px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; }
 .hero h1 { font-size: clamp(48px, 8vw, 84px); line-height: 1.1; margin: 18px 0; font-weight: bold; color: var(--gold); letter-spacing: 0.02em; }
