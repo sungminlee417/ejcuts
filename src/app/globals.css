@@ -51,16 +51,16 @@ nav a:hover { color: var(--gold); }
    Transparent cut-out, no background/scenery, no square shape,
    no white spots between leaves. */
 .hero-leaves {
-  position: absolute; left: -78px; top: -58px;
-  width: 375px; max-width: 42vw; height: auto; opacity: 0.96;
+  position: absolute; left: -92px; top: -66px;
+  width: 420px; max-width: 46vw; height: auto; opacity: 0.96;
   pointer-events: none; filter: saturate(1.12);
-  transform: rotate(-7deg);
+  transform: rotate(-7deg) scaleX(1.18);
 }
 .hero-leaves-right {
-  position: absolute; right: -78px; top: -58px;
-  width: 375px; max-width: 42vw; height: auto; opacity: 0.96;
+  position: absolute; right: -92px; top: -66px;
+  width: 420px; max-width: 46vw; height: auto; opacity: 0.96;
   pointer-events: none; filter: saturate(1.12);
-  transform: scaleX(-1) rotate(-7deg);
+  transform: scaleX(-1.18) rotate(-7deg);
 }
 .hero-inner { position: relative; z-index: 1; }
 /* Soft light wash behind the letters only, so text stays readable
@@ -93,12 +93,12 @@ nav a:hover { color: var(--gold); }
 }
 @media (max-width: 720px) {
   .hero-leaves {
-    left: -82px; top: -48px;
-    width: 240px; max-width: 56vw; opacity: 0.86;
+    left: -94px; top: -54px;
+    width: 270px; max-width: 60vw; opacity: 0.86;
   }
   .hero-leaves-right {
-    right: -82px; top: -48px;
-    width: 240px; max-width: 56vw; opacity: 0.86;
+    right: -94px; top: -54px;
+    width: 270px; max-width: 60vw; opacity: 0.86;
   }
   .section-flower { right: -90px; width: 320px; opacity: 0.85; }
 }
