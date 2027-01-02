@@ -47,21 +47,20 @@ nav a:hover { color: var(--gold); }
   position: relative; overflow: hidden; text-align: center;
   padding: 44px 0 34px;
 }
-/* Realistic plumeria: white-yellow petals + green leaves,
-   transparent cut-out on the side like the Aveda section, smaller,
-   not center. No background/scenery, no square/rectangle shape. */
-.hero-flower {
-  position: absolute; right: -70px; top: 50%;
-  width: 340px; max-width: 42vw; height: auto; opacity: 0.98;
-  pointer-events: none; filter: saturate(1.18);
-  transform: translateY(-50%) scaleX(-1);
-}
-/* Leaves only, top-left corner/side, balancing the right flower. */
+/* Leaves only on both hero sides, no flower at the top.
+   Transparent cut-out, no background/scenery, no square shape,
+   no white spots between leaves. */
 .hero-leaves {
-  position: absolute; left: -70px; top: -52px;
-  width: 330px; max-width: 40vw; height: auto; opacity: 0.96;
+  position: absolute; left: -78px; top: -58px;
+  width: 375px; max-width: 42vw; height: auto; opacity: 0.96;
   pointer-events: none; filter: saturate(1.12);
   transform: rotate(-7deg);
+}
+.hero-leaves-right {
+  position: absolute; right: -78px; top: -58px;
+  width: 375px; max-width: 42vw; height: auto; opacity: 0.96;
+  pointer-events: none; filter: saturate(1.12);
+  transform: scaleX(-1) rotate(-7deg);
 }
 .hero-inner { position: relative; z-index: 1; }
 /* Soft light wash behind the letters only, so text stays readable
@@ -93,14 +92,13 @@ nav a:hover { color: var(--gold); }
   border-radius: 50%;
 }
 @media (max-width: 720px) {
-  .hero-flower {
-    right: -82px; top: 50%;
-    width: 220px; max-width: 54vw; opacity: 0.92;
-    transform: translateY(-50%) scaleX(-1);
-  }
   .hero-leaves {
-    left: -74px; top: -42px;
-    width: 210px; max-width: 54vw; opacity: 0.88;
+    left: -82px; top: -48px;
+    width: 240px; max-width: 56vw; opacity: 0.86;
+  }
+  .hero-leaves-right {
+    right: -82px; top: -48px;
+    width: 240px; max-width: 56vw; opacity: 0.86;
   }
   .section-flower { right: -90px; width: 320px; opacity: 0.85; }
 }

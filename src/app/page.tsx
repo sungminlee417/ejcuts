@@ -39,8 +39,8 @@ export default async function HomePage() {
             aria-hidden="true"
           />
           <img
-            className="hero-flower"
-            src={PLUMERIA}
+            className="hero-leaves-right"
+            src={PLUMERIA_LEAVES}
             alt=""
             aria-hidden="true"
           />
