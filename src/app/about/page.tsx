@@ -58,9 +58,7 @@ export default function AboutPage() {
             <p className="lede">
               EJ at Mary&apos;s Hair Studio, 1508 Lavaca St, Austin, TX
               78701. Monday, Wednesday, Thursday, and Friday 9am-5pm.
-              Saturday 9am-4pm. Tuesday off. Sunday closed. Closed
-              January 1, July 4, Thanksgiving Day, Christmas Day, and
-              Easter Day.
+              Saturday 9am-4pm. Tuesday off. Sunday closed.
             </p>
             <div className="cards">
               {POINTS.map((point) => (
