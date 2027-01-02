@@ -47,14 +47,14 @@ nav a:hover { color: var(--gold); }
   position: relative; overflow: hidden; text-align: center;
   padding: 44px 0 34px;
 }
-/* Realistic plumeria: bigger, white-yellow petals + green leaves,
-   transparent cut-out under/behind the letters. No background/scenery,
+/* Realistic plumeria: white-yellow petals + green leaves,
+   transparent cut-out in the corner, not center. No background/scenery,
    no square/rectangle shape. */
 .hero-flower {
-  position: absolute; left: 50%; top: 50%;
-  width: 660px; max-width: 98vw; height: auto; opacity: 1;
+  position: absolute; left: -92px; top: 50%;
+  width: 300px; max-width: 40vw; height: auto; opacity: 0.98;
   pointer-events: none; filter: saturate(1.18);
-  transform: translate(-50%, -50%) rotate(-4deg);
+  transform: translateY(-50%) rotate(-4deg);
 }
 .hero-inner { position: relative; z-index: 1; }
 /* Soft light wash behind the letters only, so text stays readable
@@ -87,8 +87,9 @@ nav a:hover { color: var(--gold); }
 }
 @media (max-width: 720px) {
   .hero-flower {
-    width: 540px; max-width: 132vw; opacity: 0.92;
-    transform: translate(-50%, -50%) rotate(-4deg);
+    left: -72px; top: 50%;
+    width: 190px; max-width: 50vw; opacity: 0.95;
+    transform: translateY(-50%) rotate(-4deg);
   }
   .section-flower { right: -90px; width: 320px; opacity: 0.85; }
 }
