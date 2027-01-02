@@ -26,7 +26,6 @@ export interface SiteContent {
   location: string;
   phone: string;
   email: string;
-  bookingUrl: string;
   instagramUrl: string;
   faqs: { question: string; answer: string }[];
 }
@@ -117,13 +116,12 @@ export const placeholderContent: SiteContent = {
   location: "Mary's Hair Studio, 1508 Lavaca St, Austin, TX 78701",
   phone: "(512) 477-7068",
   email: "",
-  bookingUrl: "https://calendar.app.google/Bu9K49zTCfC7PbB87",
   instagramUrl: "https://www.instagram.com/j.j.sola",
   faqs: [
     {
       question: "How do I book an appointment?",
       answer:
-        "Book on Google Calendar on this website, or call Mary's Hair Studio at (512) 477-7068 and ask for EJ.",
+        "Call Mary's Hair Studio at (512) 477-7068 and ask for EJ.",
     },
     {
       question: "Are walk-ins welcome?",

@@ -44,7 +44,7 @@ export default function AboutPage() {
           <nav>
             <a href="/">Home</a>
             <a href="/#services">Services</a>
-            <a href="/#book">Book</a>
+            <a href="/#book">Call</a>
           <a href="/#parking">Parking</a>
             <a href="/#faq">FAQ</a>
           </nav>
@@ -69,12 +69,6 @@ export default function AboutPage() {
               ))}
             </div>
             <p style={{ marginTop: 32 }}>
-              <a
-                className="button"
-                href="https://calendar.app.google/Bu9K49zTCfC7PbB87"
-              >
-                Book on Google Calendar
-              </a>{" "}
               <a className="button" href="tel:+15124777068">
                 Call Mary&apos;s (512) 477-7068
               </a>

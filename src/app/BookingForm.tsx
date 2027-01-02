@@ -1,15 +1,7 @@
 export default function BookingForm() {
   return (
     <div style={{ maxWidth: 520 }}>
-      <h3>Two ways to book</h3>
-      <p>
-        <a
-          className="button"
-          href="https://calendar.app.google/Bu9K49zTCfC7PbB87"
-        >
-          Book on Google Calendar
-        </a>
-      </p>
+      <h3>Call to book</h3>
       <p>
         <a className="button" href="tel:+15124777068">
           Call Mary&apos;s (512) 477-7068

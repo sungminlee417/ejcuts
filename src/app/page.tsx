@@ -23,7 +23,7 @@ export default async function HomePage() {
           <nav>
             <a href="#services">Services</a>
             <a href="/about">About</a>
-            <a href="#book">Book</a>
+            <a href="#book">Call</a>
             <a href="#parking">Parking</a>
             <a href="#faq">FAQ</a>
           </nav>
@@ -74,8 +74,8 @@ export default async function HomePage() {
                     <summary>More about this service</summary>
                     <p>{service.description}</p>
                   </details>
-                  <a className="book-link" href="#book">
-                    Book
+                  <a className="book-link" href="tel:+15124777068">
+                    Call to book
                   </a>
                 </article>
               ))}
@@ -145,15 +145,11 @@ export default async function HomePage() {
         <section id="book">
           <div className="wrap two-col">
             <div>
-              <h2>Book here</h2>
+              <h2>Call to book</h2>
               <p className="lede">
-                Two ways to book: book on Google Calendar, or call
-                Mary&apos;s Hair Studio and ask for EJ.
+                To book, call Mary&apos;s Hair Studio and ask for EJ.
               </p>
               <p>
-                <a className="button" href={content.bookingUrl}>
-                  Book on Google Calendar
-                </a>{" "}
                 <a className="button" href="tel:+15124777068">
                   Call Mary&apos;s (512) 477-7068
                 </a>
