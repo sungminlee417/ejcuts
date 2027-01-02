@@ -48,13 +48,13 @@ nav a:hover { color: var(--gold); }
   padding: 44px 0 34px;
 }
 /* Realistic plumeria: white-yellow petals + green leaves,
-   transparent cut-out in the corner, not center. No background/scenery,
-   no square/rectangle shape. */
+   transparent cut-out on the side like the Aveda section, smaller,
+   not center. No background/scenery, no square/rectangle shape. */
 .hero-flower {
-  position: absolute; left: -92px; top: 50%;
-  width: 300px; max-width: 40vw; height: auto; opacity: 0.98;
+  position: absolute; right: -70px; top: 50%;
+  width: 340px; max-width: 42vw; height: auto; opacity: 0.98;
   pointer-events: none; filter: saturate(1.18);
-  transform: translateY(-50%) rotate(-4deg);
+  transform: translateY(-50%) scaleX(-1);
 }
 .hero-inner { position: relative; z-index: 1; }
 /* Soft light wash behind the letters only, so text stays readable
@@ -87,9 +87,9 @@ nav a:hover { color: var(--gold); }
 }
 @media (max-width: 720px) {
   .hero-flower {
-    left: -72px; top: 50%;
-    width: 190px; max-width: 50vw; opacity: 0.95;
-    transform: translateY(-50%) rotate(-4deg);
+    right: -82px; top: 50%;
+    width: 220px; max-width: 54vw; opacity: 0.92;
+    transform: translateY(-50%) scaleX(-1);
   }
   .section-flower { right: -90px; width: 320px; opacity: 0.85; }
 }
