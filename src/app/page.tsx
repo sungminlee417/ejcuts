@@ -1,6 +1,7 @@
 import { getContent } from "@/lib/getContent";
 import BookingForm from "./BookingForm";
 import { EJ_LOGO, EJ_LOGO_WIDTH, EJ_LOGO_HEIGHT } from "@/lib/ejLogo";
+import { PLUMERIA } from "@/lib/plumeria";
 
 export default async function HomePage() {
   const content = await getContent();
@@ -29,16 +30,24 @@ export default async function HomePage() {
       </header>
 
       <main>
-        <div className="hero wrap">
+        <div className="hero">
           <img
-            className="ej-logo-hero"
-            src={EJ_LOGO}
-            alt="EJ logo — scissors, face, and leaves"
-            width={EJ_LOGO_WIDTH}
-            height={EJ_LOGO_HEIGHT}
+            className="hero-flower"
+            src={PLUMERIA}
+            alt=""
+            aria-hidden="true"
           />
-          <div className="tagline">{content.tagline}</div>
-          <p>{content.heroSubheading}</p>
+          <div className="wrap hero-inner">
+            <img
+              className="ej-logo-hero"
+              src={EJ_LOGO}
+              alt="EJ logo — scissors, face, and leaves"
+              width={EJ_LOGO_WIDTH}
+              height={EJ_LOGO_HEIGHT}
+            />
+            <div className="tagline">{content.tagline}</div>
+            <p>{content.heroSubheading}</p>
+          </div>
         </div>
 
         <section id="services">
@@ -67,8 +76,14 @@ export default async function HomePage() {
           </div>
         </section>
 
-        <section id="aveda">
-          <div className="wrap">
+        <section id="aveda" className="flower-section">
+          <img
+            className="section-flower"
+            src={PLUMERIA}
+            alt=""
+            aria-hidden="true"
+          />
+          <div className="wrap flower-section-inner">
             <div>
               <h2>Aveda Products</h2>
               <p className="lede">

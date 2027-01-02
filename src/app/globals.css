@@ -43,7 +43,44 @@ header.site .wrap {
 nav a { margin-left: 22px; text-decoration: none; font-size: 15px; }
 nav a:hover { color: var(--gold); }
 
-.hero { padding: 36px 20px 20px; text-align: center; }
+.hero {
+  position: relative; overflow: hidden; text-align: center;
+  padding: 36px 0 20px;
+}
+.hero-flower {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: left center;
+  opacity: 0.55; pointer-events: none;
+}
+.hero::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(90deg,
+    rgba(201, 214, 226, 0.18) 0%,
+    rgba(201, 214, 226, 0.72) 42%,
+    rgba(201, 214, 226, 0.9) 72%,
+    rgba(201, 214, 226, 0.82) 100%);
+}
+.hero-inner { position: relative; z-index: 1; }
+.flower-section { position: relative; overflow: hidden; }
+.section-flower {
+  position: absolute; top: 0; right: 0; height: 100%;
+  width: min(560px, 58%); object-fit: cover; object-position: left center;
+  transform: scaleX(-1); opacity: 0.34; pointer-events: none;
+  /* Mask is flipped with the image: fades the edge nearest the text. */
+  -webkit-mask-image: linear-gradient(90deg, black 58%, transparent 100%);
+  mask-image: linear-gradient(90deg, black 58%, transparent 100%);
+}
+.flower-section-inner { position: relative; z-index: 1; }
+@media (max-width: 720px) {
+  .hero-flower { object-position: 16% center; opacity: 0.4; }
+  .hero::after {
+    background: linear-gradient(180deg,
+      rgba(201, 214, 226, 0.55) 0%,
+      rgba(201, 214, 226, 0.88) 58%,
+      rgba(201, 214, 226, 0.94) 100%);
+  }
+  .section-flower { width: 85%; opacity: 0.18; }
+}
 .hero .tagline { color: #0a1f44; font-size: 20px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; }
 .hero h1 { font-size: clamp(48px, 8vw, 84px); line-height: 1.1; margin: 18px 0; font-weight: bold; color: var(--gold); letter-spacing: 0.02em; }
 .hero p { color: #0a1f44; font-size: 24px; line-height: 1.5; max-width: 720px; margin: 16px auto 28px; }
