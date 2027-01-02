@@ -56,6 +56,13 @@ nav a:hover { color: var(--gold); }
   pointer-events: none; filter: saturate(1.18);
   transform: translateY(-50%) scaleX(-1);
 }
+/* Leaves only, top-left corner/side, balancing the right flower. */
+.hero-leaves {
+  position: absolute; left: -58px; top: -42px;
+  width: 272px; max-width: 34vw; height: auto; opacity: 0.96;
+  pointer-events: none; filter: saturate(1.12);
+  transform: rotate(-7deg);
+}
 .hero-inner { position: relative; z-index: 1; }
 /* Soft light wash behind the letters only, so text stays readable
    over the flower without hiding it. */
@@ -90,6 +97,10 @@ nav a:hover { color: var(--gold); }
     right: -82px; top: 50%;
     width: 220px; max-width: 54vw; opacity: 0.92;
     transform: translateY(-50%) scaleX(-1);
+  }
+  .hero-leaves {
+    left: -62px; top: -34px;
+    width: 172px; max-width: 46vw; opacity: 0.88;
   }
   .section-flower { right: -90px; width: 320px; opacity: 0.85; }
 }
